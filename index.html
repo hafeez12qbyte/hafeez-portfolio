@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Hafeez Shoukat, Websites for Small Businesses | React and Next.js Developer</title>
+<meta name="description" content="Hafeez Shoukat builds fast React and Next.js websites for small businesses: landing pages, business websites and redesigns. Builder of InvoiceFlow.">
+<link rel="canonical" href="https://hafeez-shoukat-portfolio.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hafeez Shoukat">
+<meta property="og:title" content="Hafeez Shoukat, Websites for Small Businesses | React and Next.js Developer">
+<meta property="og:description" content="Hafeez Shoukat builds fast React and Next.js websites for small businesses: landing pages, business websites and redesigns. Builder of InvoiceFlow.">
+<meta property="og:url" content="https://hafeez-shoukat-portfolio.pages.dev/">
+<meta property="og:image" content="https://hafeez-shoukat-portfolio.pages.dev/hafeez.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hafeez Shoukat, Websites for Small Businesses | React and Next.js Developer">
+<meta name="twitter:description" content="Fast React and Next.js websites for small businesses: landing pages, business websites and redesigns. Builder of InvoiceFlow.">
+<meta name="twitter:image" content="https://hafeez-shoukat-portfolio.pages.dev/hafeez.jpg">
+<link rel="stylesheet" href="./fonts/fonts.css">
+<style>
+/* Hallmark · shape: Index as a field guide · genre: editorial · theme: Hedgerow (by request) · redesign: full
+ * hero: Corridor · nav: edge-aligned · footer: index columns · imagery: the user's own project pictures · signature: the work set as a ruled field-guide index · hedgerow: hedge · draw: 226efb, Band and Grid swapped for the cream services band and index rows the content needs
+ * axes: dark/high-contrast-serif/chromatic-green · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, a portfolio can read generic; led with the live InvoiceFlow picture and the ruled work index instead of claims */
+@import url("./tokens.css");
+@import url("./base.css");
+body { font-size: 1.0625rem; line-height: 1.6; }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-md); }
+.wordmark { font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); text-decoration: none; white-space: nowrap; }
+.nav { display: flex; align-items: center; gap: var(--space-lg); }
+.nav a { color: var(--color-ink-2); font-size: var(--text-sm); font-weight: 500; text-decoration: none; white-space: nowrap; transition: color var(--dur-short) var(--ease-out); }
+.nav a:hover { color: var(--color-ink); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding-inline: var(--space-lg); border: 1.5px solid var(--color-accent); border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 700; line-height: 1; white-space: nowrap; text-decoration: none; transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-accent-2); border-color: var(--color-accent-2); }
+.btn--quiet { background: transparent; color: var(--color-accent); }
+.btn--quiet:hover { background: var(--color-paper-3); }
+.nav .btn { min-height: 44px; padding-inline: var(--space-md); }
+.hero { padding-block: var(--space-3xl) var(--space-2xl); text-align: center; }
+.hero h1 { margin-inline: auto; max-width: 16ch; }
+.hero .lead { margin: var(--space-lg) auto 0; color: var(--color-ink-2); }
+.hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+.hero-figure { margin: var(--space-2xl) 0 0; text-align: left; }
+.hero-figure .frame { aspect-ratio: 21 / 9; }
+.hero-figure figcaption { margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.frame img, .work-thumb img, .portrait img { outline: var(--rule-hair) solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+section { padding-block: var(--section-gap-s); }
+.section-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.section-head p { color: var(--color-ink-2); max-width: 52ch; }
+.work-index { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--color-accent); }
+.work-row { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 2fr) minmax(0, 2fr); gap: var(--gap-columns); align-items: center; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.work-thumb { margin: 0; aspect-ratio: 16 / 10; }
+.work-main p { margin-top: var(--space-xs); color: var(--color-ink-2); max-width: 58ch; }
+.work-kind { color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.work-link { justify-self: end; color: var(--color-ink); font-size: var(--text-sm); font-weight: 700; text-decoration-color: var(--color-accent); text-decoration-thickness: 1.5px; white-space: nowrap; transition: color var(--dur-short) var(--ease-out); }
+.work-link:hover { color: var(--color-accent-2); }
+.band-cream { background: var(--color-ink); color: var(--color-paper); }
+.band-cream .section-head p { color: var(--color-paper-3); }
+.services { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--color-accent-deep); }
+.service { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 4fr); gap: var(--gap-columns); padding-block: var(--space-xl); border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-paper) 24%, var(--color-ink)); }
+.price { font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.08; font-variant-numeric: lining-nums tabular-nums; }
+.price small { display: block; margin-top: var(--space-xs); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 500; color: var(--color-paper-3); }
+.service p { margin-top: var(--space-xs); color: var(--color-paper-3); max-width: 52ch; }
+.service ul { margin: 0; padding-left: var(--space-md); color: var(--color-paper-3); }
+.service li + li { margin-top: var(--space-2xs); }
+.service-link { display: inline-block; margin-top: var(--space-md); color: var(--color-paper); font-size: var(--text-sm); font-weight: 700; text-decoration-color: var(--color-accent-deep); text-decoration-thickness: 1.5px; white-space: nowrap; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; }
+.about-copy p { color: var(--color-ink-2); max-width: 62ch; }
+.about-copy p + p { margin-top: var(--space-md); }
+.about-copy strong { color: var(--color-ink); font-weight: 700; }
+.skills { display: flex; flex-wrap: wrap; gap: var(--space-xs); margin: var(--space-xl) 0 0; padding: 0; list-style: none; }
+.skills li { padding: var(--space-xs) var(--space-md); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); color: var(--color-ink-2); font-size: var(--text-sm); font-weight: 500; }
+.portrait { margin: 0; }
+.portrait .frame { aspect-ratio: 4 / 5; }
+.portrait figcaption { margin-top: var(--space-sm); color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: var(--space-2xl); padding-block: var(--space-xl); border-block: var(--rule-hair) solid var(--color-rule); }
+.figure { padding-inline: var(--space-lg); border-left: var(--rule-hair) solid var(--color-rule); }
+.figure:first-child { padding-left: 0; border-left: 0; }
+.figure b { display: block; font-family: var(--font-display); font-weight: 400; font-size: var(--text-display-s); line-height: 1.08; font-variant-numeric: lining-nums tabular-nums; }
+.figure:first-child b { color: var(--color-accent); }
+.figure span { display: block; margin-top: var(--space-xs); color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.steps { list-style: none; counter-reset: step; margin: var(--space-2xl) 0 0; padding: 0; border-top: 1.5px solid var(--color-accent); }
+.steps li { counter-increment: step; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 5fr) minmax(0, 6fr); gap: var(--gap-columns); align-items: baseline; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.steps li::before { content: counter(step); font-family: var(--font-display); font-size: var(--text-2xl); color: var(--color-accent); font-variant-numeric: lining-nums tabular-nums; }
+.steps p { color: var(--color-ink-2); max-width: 58ch; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; }
+.contact-list { list-style: none; margin: 0; padding: 0; border-top: 1.5px solid var(--color-accent); }
+.contact-list li { display: flex; justify-content: space-between; gap: var(--space-lg); padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); color: var(--color-muted); font-size: var(--text-sm); font-weight: 500; }
+.contact-list a { color: var(--color-ink); font-weight: 700; text-decoration-color: var(--color-accent); white-space: nowrap; }
+.contact h2 { max-width: 18ch; }
+.contact .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
+footer { padding-block: var(--space-2xl) var(--space-xl); border-top: var(--rule-hair) solid var(--color-muted); }
+.footer-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 3fr); gap: var(--gap-columns); }
+.footer-name { font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.08; }
+.footer-note { margin-top: var(--space-md); color: var(--color-muted); max-width: 48ch; }
+.footer-links { list-style: none; margin: 0; padding: 0; }
+.footer-links li + li { margin-top: var(--space-sm); }
+.footer-links a { color: var(--color-ink-2); font-size: var(--text-sm); font-weight: 500; text-decoration-color: var(--color-accent); white-space: nowrap; }
+.footer-legal { margin-top: var(--space-2xl); color: var(--color-muted); font-size: var(--text-sm); }
+.js [data-reveal] { opacity: 0; transform: translateY(8px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out); transition-delay: calc(var(--i, 0) * 40ms); }
+.js [data-reveal].is-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js [data-reveal] { opacity: 1; transform: none; transition: none; } }
+@media (max-width: 60rem) {
+  .nav a:not(.btn) { display: none; }
+  .section-head, .about-grid, .footer-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .work-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .work-link { justify-self: start; }
+  .service { grid-template-columns: minmax(0, 1fr); }
+  .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
+  .figure:nth-child(3) { padding-left: 0; border-left: 0; }
+  .steps li { grid-template-columns: minmax(0, 1fr) minmax(0, 11fr); }
+  .steps p { grid-column: 2; }
+  .hero-figure .frame { aspect-ratio: 4 / 3; }
+}
+@media (max-width: 40rem) {
+  .work-row { grid-template-columns: minmax(0, 1fr); }
+  .hero { padding-block: var(--space-2xl) var(--space-xl); }
+  .hero-actions .btn, .contact-actions .btn { width: 100%; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="container">
+  <div class="topbar">
+    <a class="wordmark" href="#top" aria-label="Hafeez Shoukat, home">Hafeez Shoukat</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a>
+      <a class="btn btn--quiet" href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Hire me on Upwork</a>
+    </nav>
+  </div>
+  <div class="hero" id="top">
+    <h1>Websites for the businesses on your street.</h1>
+    <p class="lead">Fast React and Next.js websites that turn visitors into calls and bookings.</p>
+    <div class="hero-actions">
+      <a class="btn btn--primary" href="#work">See my work</a>
+      <a class="btn btn--quiet" href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Hire me on Upwork</a>
+    </div>
+    <figure class="hero-figure">
+      <div class="frame" data-slot="hero" data-alt="InvoiceFlow dashboard, Hafeez's live invoicing product"><img src="invoiceflow.jpg" alt="InvoiceFlow dashboard" width="1280" height="720" fetchpriority="high"></div>
+      <figcaption>InvoiceFlow, my own invoicing product, live in production. Every shop in the work below is a kind of client I build for.</figcaption>
+    </figure>
+  </div>
+</header>
+<main id="main">
+  <section id="work"><div class="container">
+    <div class="section-head"><h2>Real projects, live on the internet</h2><p>One live product of my own, and concept builds that show exactly what a business in each trade gets. Open any of them. They all really work.</p></div>
+    <ul class="work-index">
+<li class="work-row" data-reveal style="--i:0">
+      <figure class="work-thumb" data-slot="work-1" data-alt="InvoiceFlow dashboard"><img src="invoiceflow.jpg" alt="InvoiceFlow dashboard" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>InvoiceFlow</h3><p>Invoices, quotations, payments and reminders. React, FastAPI and PostgreSQL, live in production.</p></div>
+      <p class="work-kind">Live product, my own SaaS</p>
+      <a class="work-link" href="https://invoiceflow-web-drab.vercel.app/" target="_blank" rel="noopener">Open the live app</a>
+    </li>
+<li class="work-row" data-reveal style="--i:1">
+      <figure class="work-thumb" data-slot="work-2" data-alt="Visora AI visibility analytics SaaS dashboard"><img src="visora.jpg" alt="Visora AI visibility analytics SaaS dashboard" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>AI Visibility Analytics SaaS</h3><p>Landing page, sign-up and a working dashboard tracking how ChatGPT, Perplexity and Gemini talk about a brand, with reports and plan billing.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/visora-ai-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:2">
+      <figure class="work-thumb" data-slot="work-3" data-alt="VELMARA luxury clothing store and admin dashboard"><img src="store.jpg" alt="VELMARA luxury clothing store and admin dashboard" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>E-Commerce Store with Admin Dashboard</h3><p>Live search, filters, variants and checkout, plus an admin dashboard where revenue, inventory and orders update each other.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/velmara-store-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:3">
+      <figure class="work-thumb" data-slot="work-4" data-alt="Fadehaus barbershop website"><img src="barber.jpg" alt="Fadehaus barbershop website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Barbershop Website with Online Booking</h3><p>Pick a service and a barber, choose a real time slot, get a booking reference. A complete appointment system for a Nashville barbershop.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/fadehaus-barbershop-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:0">
+      <figure class="work-thumb" data-slot="work-5" data-alt="Fixly home services booking platform"><img src="fixly.jpg" alt="Fixly home services booking platform" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Home Services Booking Platform</h3><p>Customers book pros online with upfront prices. The business runs a live job board where revenue updates as jobs complete.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/fixly-platform-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:1">
+      <figure class="work-thumb" data-slot="work-6" data-alt="PulseTrade real-time trading dashboard"><img src="pulsetrade.jpg" alt="PulseTrade real-time trading dashboard" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Real-Time Trading Dashboard</h3><p>Streaming ticker, watchlist, multi-timeframe charts and a working order panel. Every figure reconciles against cash and holdings.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/pulsetrade-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:2">
+      <figure class="work-thumb" data-slot="work-7" data-alt="ClientDesk CRM dashboard with sales pipeline"><img src="clientdesk.jpg" alt="ClientDesk CRM dashboard with sales pipeline" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>CRM with Sales Pipeline</h3><p>A five-stage deal pipeline, contacts and tasks. Pipeline value, revenue won and average deal all calculate from the same deals.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/clientdesk-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:3">
+      <figure class="work-thumb" data-slot="work-8" data-alt="RapidFlow Plumbing website"><img src="plumbing.jpg" alt="RapidFlow Plumbing website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Plumbing Company Website with Online Booking</h3><p>24/7 emergency banner, services with prices, a 3-step how-it-works and a booking form with a sticky call bar on mobile.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/rapidflow-plumbing-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:0">
+      <figure class="work-thumb" data-slot="work-9" data-alt="Osteria Luna restaurant website"><img src="restaurant.jpg" alt="Osteria Luna restaurant website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Restaurant Website with Online Reservations</h3><p>A 20-dish tabbed menu, private events and a reservation form that confirms on the spot.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/osteria-luna-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:1">
+      <figure class="work-thumb" data-slot="work-10" data-alt="BrightSmile dental clinic redesign"><img src="dental.jpg" alt="BrightSmile dental clinic redesign" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Website Redesign, Before and After</h3><p>A 2009 dental site rebuilt for 2026. Drag the slider: online booking, clear prices and insurance info, working on phones.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/brightsmile-redesign-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:2">
+      <figure class="work-thumb" data-slot="work-11" data-alt="HYDRA Athletics gym website"><img src="gym.jpg" alt="HYDRA Athletics gym website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Gym Website with Class Schedule and BMI Calculator</h3><p>Animated water-drop theme, live class timetable, monthly and yearly pricing toggle and a BMI calculator that recommends a program.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/hydra-athletics-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:3">
+      <figure class="work-thumb" data-slot="work-12" data-alt="Wanderpeak travel agency website"><img src="travel.jpg" alt="Wanderpeak travel agency website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Travel Agency Website with Trip Search</h3><p>Search trips by region and budget, then plan one in two clicks. The form arrives pre-filled with the trip picked.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/wanderpeak-travel-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+<li class="work-row" data-reveal style="--i:0">
+      <figure class="work-thumb" data-slot="work-13" data-alt="Barakah Umrah and Travels website"><img src="umrah.jpg" alt="Barakah Umrah and Travels website" width="640" height="400" loading="lazy"></figure>
+      <div class="work-main"><h3>Umrah Travel Agency with Package Builder</h3><p>Six packages with honest hotel distances from the Haram, and a builder estimating cost by city, tier, duration and room sharing.</p></div>
+      <p class="work-kind">Concept project</p>
+      <a class="work-link" href="https://hafeez12qbyte.github.io/barakah-umrah-demo/" target="_blank" rel="noopener">Open live demo</a>
+    </li>
+    </ul>
+  </div></section>
+  <section class="band-cream" id="services"><div class="container">
+    <div class="section-head"><h2>Fixed prices, no surprises</h2><p>Order through Upwork Project Catalog. The price you see is the price you pay, with delivery dates and revisions agreed before we start.</p></div>
+    <ul class="services">
+      <li class="service"><div class="price">$75<small>from, 3 to 7 days</small></div><div><h3>Landing Page</h3><p>One fast page that sells one thing well: a service, an offer, a launch.</p><a class="service-link" href="https://www.upwork.com/services/product/development-it-a-fast-landing-page-for-your-small-business-built-with-react-and-next-js-2125293545183099673" target="_blank" rel="noopener">Order on Upwork</a></div><ul><li>React and Next.js, mobile-first</li><li>Copy polish and contact/booking form</li><li>2 to 4 revisions by tier</li></ul></li>
+      <li class="service"><div class="price">$250<small>from, 7 to 14 days</small></div><div><h3>Complete Business Website</h3><p>A full website for your business: services, prices, reviews, booking and contact.</p><a class="service-link" href="https://www.upwork.com/services/product/development-it-a-complete-small-business-website-built-with-react-and-next-js-2125613149248185231" target="_blank" rel="noopener">Order on Upwork</a></div><ul><li>Up to 5+ pages, your branding</li><li>Forms that reach your inbox or WhatsApp</li><li>Launched and handed over with a walkthrough</li></ul></li>
+      <li class="service"><div class="price">Custom<small>quoted in writing</small></div><div><h3>Redesigns and Something Else</h3><p>An old website made modern, or a job that does not fit the boxes above.</p><a class="service-link" href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Message me on Upwork</a></div><ul><li>Free look at your current site first</li><li>Written quote before any work starts</li><li>No obligation to continue</li></ul></li>
+    </ul>
+  </div></section>
+  <section id="about"><div class="container">
+    <div class="section-head"><h2>A developer who ships, and runs what he ships</h2><p>Based in Lahore, Pakistan, building for small businesses in the US and beyond.</p></div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>I am <strong>Hafeez Shoukat</strong>, a freelance web developer. I specialise in the websites local businesses actually need: fast, clear, and built to bring in calls and bookings.</p>
+        <p>I am also the builder of <strong>InvoiceFlow</strong>, my own invoicing product, designed, coded, deployed and maintained by me alone. When you hire me, you get someone who has carried a real product through every stage, not just finished tutorials.</p>
+        <ul class="skills"><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>JavaScript</li><li>FastAPI</li><li>PostgreSQL</li><li>three.js</li></ul>
+      </div>
+      <figure class="portrait"><div class="frame" data-slot="portrait" data-alt="Hafeez Shoukat, web developer"><img src="hafeez.jpg" alt="Hafeez Shoukat, web developer" width="800" height="1000" loading="lazy"></div><figcaption>Hafeez Shoukat, Lahore, Pakistan</figcaption></figure>
+    </div>
+    <div class="figures">
+      <div class="figure"><b>13</b><span>Live projects on the web</span></div>
+      <div class="figure"><b>1</b><span>SaaS product in production</span></div>
+      <div class="figure"><b>2</b><span>Fixed-price Upwork services</span></div>
+      <div class="figure"><b>100%</b><span>Built and deployed by me</span></div>
+    </div>
+    <ol class="steps">
+      <li><h3>Tell me about your business</h3><p>A short message is enough: what you do, who it is for, and what the website must achieve.</p></li>
+      <li><h3>Written quote, fixed price</h3><p>You get the price, the pages and the delivery date in writing before anything starts.</p></li>
+      <li><h3>Build and review together</h3><p>You see the site as it comes together and ask for changes while they are still easy.</p></li>
+      <li><h3>Launch and handover</h3><p>Your site goes live, and I walk you through everything so you are never locked in.</p></li>
+    </ol>
+  </div></section>
+  <section class="contact" id="contact"><div class="container">
+    <div class="contact-grid"><div>
+    <h2>Have a business that needs a website?</h2>
+    <p class="lead">Tell me what you do and what you want the website to bring you. I will reply with honest advice and a fixed written quote, no pressure either way.</p>
+    <div class="contact-actions">
+      <a class="btn btn--quiet" href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Start on Upwork</a>
+      <a class="btn btn--quiet" href="https://www.linkedin.com/in/hafeez-shoukat-2b5200360" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    </div></div>
+    <ul class="contact-list">
+      <li><span>Where</span><span>Lahore, Pakistan</span></li>
+      <li><span>Work</span><a href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Upwork profile</a></li>
+      <li><span>Connect</span><a href="https://www.linkedin.com/in/hafeez-shoukat-2b5200360" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><span>Product</span><a href="https://invoiceflow-web-drab.vercel.app/" target="_blank" rel="noopener">InvoiceFlow</a></li>
+    </ul></div>
+  </div></section>
+</main>
+<footer><div class="container">
+  <div class="footer-grid">
+    <div><p class="footer-name">Hafeez Shoukat</p><p class="footer-note">Websites for small businesses, built with React and Next.js. Lahore, Pakistan.</p></div>
+    <ul class="footer-links"><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+    <ul class="footer-links"><li><a href="https://www.upwork.com/freelancers/~013c45c3dd4a3aa8a3" target="_blank" rel="noopener">Upwork profile</a></li><li><a href="https://www.linkedin.com/in/hafeez-shoukat-2b5200360" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://invoiceflow-web-drab.vercel.app/" target="_blank" rel="noopener">InvoiceFlow</a></li></ul>
+  </div>
+  <p class="footer-legal">© 2026 Hafeez Shoukat, Lahore, Pakistan</p>
+</div></footer>
+<script>
+(function () {
+  var els = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-in'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -10% 0px' });
+  els.forEach(function (el) { io.observe(el); });
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
